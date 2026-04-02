@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+data/*.json
+data/cron.log
+venv/
+.venv/
+*.swp
+.DS_Store
